@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbike Motor Company - Ride the Future</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-lg sticky top-0 z-50 rounded-b-xl">
+        <nav class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <!-- Starbike Logo (simple text or an SVG placeholder) -->
+                <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L3 12l5.714-2.143L11 3z"></path>
+                </svg>
+                <a href="#" class="text-2xl font-bold text-gray-800">Starbike</a>
+            </div>
+            <div class="mt-4 md:mt-0">
+                <ul class="flex flex-wrap justify-center space-x-6">
+                    <li><a href="#home" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors duration-300">Home</a></li>
+                    <li><a href="models.html" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors duration-300">Models</a></li>
+                    <li><a href="shop.html" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors duration-300">Shop</a></li>
+                    <li><a href="about.html" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors duration-300">About Us</a></li>
+                    <li><a href="contact.html" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors duration-300">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-gradient-to-r from-indigo-700 to-purple-800 text-white py-20 md:py-32 overflow-hidden rounded-b-xl shadow-lg">
+        <!-- Background image/overlay for visual appeal -->
+        <div class="absolute inset-0 bg-cover bg-center opacity-30" style="background-image: url('https://placehold.co/1920x1080/000000/FFFFFF?text=Modern+Motorbike');"></div>
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4 animate-fade-in-down">
+                Experience the Thrill of the Ride
+            </h1>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto animate-fade-in-up">
+                Starbike Motor Company brings you cutting-edge design, unparalleled performance, and a journey like no other.
+            </p>
+            <a href="models.html" class="inline-block bg-white text-indigo-700 hover:bg-indigo-100 px-8 py-4 rounded-full text-lg font-semibold shadow-xl transition-all duration-300 transform hover:scale-105">
+                Explore Our Models
+            </a>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-16 md:py-24 bg-white rounded-xl shadow-inner mt-8 mx-auto container px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">Why Choose Starbike?</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-center">
+
+            <!-- Feature 1 -->
+            <div class="bg-gray-100 p-8 rounded-xl shadow-md flex flex-col items-center">
+                <div class="text-indigo-600 mb-4">
+                    <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold mb-3 text-gray-800">Unmatched Performance</h3>
+                <p class="text-gray-600">Engineered for power, speed, and responsiveness, ensuring an exhilarating ride every time.</p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="bg-gray-100 p-8 rounded-xl shadow-md flex flex-col items-center">
+                <div class="text-indigo-600 mb-4">
+                    <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.592 1M12 8V3m0 9v3m0 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold mb-3 text-gray-800">Innovative Technology</h3>
+                <p class="text-gray-600">From advanced safety features to smart connectivity, we integrate the latest tech for your journey.</p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="bg-gray-100 p-8 rounded-xl shadow-md flex flex-col items-center">
+                <div class="text-indigo-600 mb-4">
+                    <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 002.92 12c0 3.072 1.874 5.841 4.717 7.417L12 21.385l4.363-2.528C19.729 17.818 21 15.009 21 12c0-2.783-1.357-5.46-3.593-7.172z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold mb-3 text-gray-800">Exceptional Quality</h3>
+                <p class="text-gray-600">Built with premium materials and meticulous craftsmanship, every Starbike is a testament to durability.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 md:py-24 bg-gray-50 rounded-xl shadow-inner mt-8 mx-auto container px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">What Our Riders Say</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+
+            <!-- Testimonial 1 -->
+            <div class="bg-white p-8 rounded-xl shadow-md border border-gray-200">
+                <p class="text-gray-700 leading-relaxed mb-4 italic">
+                    "My Starbike Voyager Cruiser is simply incredible. The comfort on long rides is unmatched, and the power delivery is so smooth. Best decision I've ever made for my motorcycle adventures!"
+                </p>
+                <div class="flex items-center">
+                    <img src="https://placehold.co/60x60/B0BEC5/FFFFFF?text=JD" alt="John Doe" class="w-12 h-12 rounded-full mr-4 object-cover">
+                    <div>
+                        <p class="font-semibold text-gray-800">John D.</p>
+                        <p class="text-sm text-gray-500">Avid Rider</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="bg-white p-8 rounded-xl shadow-md border border-gray-200">
+                <p class="text-gray-700 leading-relaxed mb-4 italic">
+                    "The Velocity Sport transformed my track days. Its agility and raw power are breathtaking. Starbike has truly outdone themselves with this masterpiece!"
+                </p>
+                <div class="flex items-center">
+                    <img src="https://placehold.co/60x60/9FA8DA/FFFFFF?text=AM" alt="Alice M." class="w-12 h-12 rounded-full mr-4 object-cover">
+                    <div>
+                        <p class="font-semibold text-gray-800">Alice M.</p>
+                        <p class="text-sm text-gray-500">Professional Racer</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 text-gray-300 py-8 mt-8 rounded-t-xl shadow-xl">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8 mb-6">
+                <a href="#" class="hover:text-white transition-colors duration-300">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors duration-300">Terms of Service</a>
+                <a href="#" class="hover:text-white transition-colors duration-300">Sitemap</a>
+            </div>
+            <div class="flex justify-center space-x-6 mb-6">
+                <!-- Social Media Icons (placeholders) -->
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.29 20.44c1.86-.5 3.37-1.74 3.75-3.5h-1.92c-.17.82-.7 1.5-1.44 1.88-.74.37-1.6.43-2.4-.19-.8-.62-1.2-1.55-1.07-2.48.13-.93.75-1.7 1.6-2.1.84-.4 1.8-.4 2.64-.1.84.3 1.5.8 1.9 1.5h1.9c-.38-2.3-1.8-3.9-3.75-4.5-2-.6-4.3-.4-6 .6-1.6 1.1-2.6 2.8-2.6 4.6 0 1.8 1 3.5 2.6 4.6 1.6 1.1 3.9 1.3 6 .6zM17 12c-2.4-.2-4.5 1-5.6 3.1-.3.5-.5 1-.6 1.6h1.9c.07-.3.2-.5.3-.7.5-.8 1.4-1.3 2.5-1.3s2 .5 2.5 1.3c.1.2.2.4.3.7h1.9c-.1-2.1-1.3-3.8-3.4-4z"/></svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm3.707 9.293L12 14.999l-3.707-3.707a1 1 0 011.414-1.414L12 12.586l2.293-2.293a1 1 0 011.414 1.414z"/></svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0H5a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5V5a5 5 0 00-5-5zm-7 18.5a6.5 6.5 0 110-13 6.5 6.5 0 010 13z"/></svg>
+                </a>
+            </div>
+            <p>&copy; 2025 Starbike Motor Company. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

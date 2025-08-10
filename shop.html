@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbike Shop - Explore Our Products</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-lg sticky top-0 z-50 rounded-b-xl">
+        <nav class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L3 12l5.714-2.143L11 3z"></path>
+                </svg>
+                <a href="index.html" class="text-2xl font-bold text-gray-800">Starbike</a>
+            </div>
+            <div class="mt-4 md:mt-0">
+                <ul class="flex flex-wrap justify-center space-x-6">
+                    <li><a href="index.html#home" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors duration-300">Home</a></li>
+                    <li><a href="index.html#models" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors duration-300">Models</a></li>
+                    <li><a href="#top" class="text-indigo-600 font-medium transition-colors duration-300">Shop</a></li> <!-- Active Shop link -->
+                    <li><a href="about.html#about" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors duration-300">About Us</a></li>
+                    <li><a href="contact.html#contact" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors duration-300">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Shop Content Section - Updated Layout -->
+    <section id="top" class="py-8 md:py-12 bg-gray-50 rounded-xl shadow-inner mt-8 mx-auto container px-4">
+        <h1 class="text-3xl md:text-5xl font-extrabold text-center mb-8 text-gray-800">Explore Our Shop</h1>
+
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- Left Sidebar - Categories & Search -->
+            <aside class="w-full lg:w-1/4 bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+                <div class="mb-6">
+                    <div class="relative">
+                        <input type="text" placeholder="Search products..." class="w-full p-3 pl-10 pr-4 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        <svg class="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <h2 class="text-xl font-semibold mb-4 text-gray-800">Categories</h2>
+                <ul class="space-y-2 text-gray-700">
+                    <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Motorcycles (21)</a></li>
+                    <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Bicycles (56)</a></li>
+                    <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">E-Bikes (12)</a></li>
+                    <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Helmets (18)</a></li>
+                    <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Accessories (34)</a></li>
+                    <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Apparels (71)</a></li>
+                    <ul class="ml-4 space-y-1 text-sm">
+                        <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Bag (1)</a></li>
+                        <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Dri-Fit (3)</a></li>
+                        <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Face Mask (1)</a></li>
+                        <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Glove (7)</a></li>
+                        <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Jacket (1)</a></li>
+                        <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Jersey (2)</a></li>
+                        <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Knee Pad (7)</a></li>
+                        <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Shoes (6)</a></li>
+                        <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">T-Shirt (1)</a></li>
+                        <li><a href="#" class="block hover:text-indigo-600 transition-colors duration-200 py-1">Watch (1)</a></li>
+                    </ul>
+                </ul>
+            </aside>
+
+            <!-- Right Main Content - Product Grid -->
+            <main class="w-full lg:w-3/4">
+                <div class="flex flex-col sm:flex-row justify-between items-center mb-8">
+                    <p class="text-gray-700 mb-4 sm:mb-0">Showing 1–17 of 71 results</p>
+                    <div class="relative inline-block text-gray-700">
+                        <select class="block appearance-none w-full bg-white border border-gray-300 rounded-full py-2 pl-4 pr-8 leading-tight focus:outline-none focus:bg-white focus:border-gray-500 shadow-sm">
+                            <option>Default sorting</option>
+                            <option>Sort by popularity</option>
+                            <option>Sort by average rating</option>
+                            <option>Sort by latest</option>
+                            <option>Sort by price: low to high</option>
+                            <option>Sort by price: high to low</option>
+                        </select>
+                        <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-700">
+                            <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 6.757 7.586 5.343 9z"/></svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Product Card 1 -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                        <img src="https://placehold.co/400x300/3B82F6/FFFFFF?text=Product+1" alt="Exustar MG226-GY" class="w-full h-48 object-cover object-center">
+                        <div class="p-4">
+                            <p class="text-sm text-gray-500 mb-1">Apparel</p>
+                            <h3 class="text-lg font-semibold text-gray-800">Exustar MG226-GY</h3>
+                            <!-- <p class="text-xl font-bold text-indigo-600 mt-2">$79.99</p> -->
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                        <img src="https://placehold.co/400x300/EF4444/FFFFFF?text=Product+2" alt="Exustar MG226-RD" class="w-full h-48 object-cover object-center">
+                        <div class="p-4">
+                            <p class="text-sm text-gray-500 mb-1">Apparel</p>
+                            <h3 class="text-lg font-semibold text-gray-800">Exustar MG226-RD</h3>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                        <img src="https://placehold.co/400x300/22C55E/FFFFFF?text=Product+3" alt="Exustar M1508-BK" class="w-full h-48 object-cover object-center">
+                        <div class="p-4">
+                            <p class="text-sm text-gray-500 mb-1">Apparel</p>
+                            <h3 class="text-lg font-semibold text-gray-800">Exustar M1508-BK</h3>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                        <img src="https://placehold.co/400x300/F97316/FFFFFF?text=Product+4" alt="Exustar M1810-CABX" class="w-full h-48 object-cover object-center">
+                        <div class="p-4">
+                            <p class="text-sm text-gray-500 mb-1">Apparel</p>
+                            <h3 class="text-lg font-semibold text-gray-800">Exustar M1810-CABX</h3>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 5 -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                        <img src="https://placehold.co/400x300/6366F1/FFFFFF?text=Product+5" alt="Exustar MPK302" class="w-full h-48 object-cover object-center">
+                        <div class="p-4">
+                            <p class="text-sm text-gray-500 mb-1">Apparel</p>
+                            <h3 class="text-lg font-semibold text-gray-800">Exustar MPK302</h3>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 6 -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                        <img src="https://placehold.co/400x300/EC4899/FFFFFF?text=Product+6" alt="Exustar MPK303D" class="w-full h-48 object-cover object-center">
+                        <div class="p-4">
+                            <p class="text-sm text-gray-500 mb-1">Apparel</p>
+                            <h3 class="text-lg font-semibold text-gray-800">Exustar MPK303D</h3>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 7 -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                        <img src="https://placehold.co/400x300/8B5CF6/FFFFFF?text=Product+7" alt="Exustar SBT112" class="w-full h-48 object-cover object-center">
+                        <div class="p-4">
+                            <p class="text-sm text-gray-500 mb-1">Apparel</p>
+                            <h3 class="text-lg font-semibold text-gray-800">Exustar SBT112</h3>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 8 -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                        <img src="https://placehold.co/400x300/D946EF/FFFFFF?text=Product+8" alt="Exustar SBT112-A" class="w-full h-48 object-cover object-center">
+                        <div class="p-4">
+                            <p class="text-sm text-gray-500 mb-1">Apparel</p>
+                            <h3 class="text-lg font-semibold text-gray-800">Exustar SBT112-A</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Basic Pagination (placeholder) -->
+                <div class="flex justify-center mt-12">
+                    <nav class="flex space-x-2" aria-label="Pagination">
+                        <a href="#" class="relative inline-flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-lg hover:bg-gray-100">
+                            Previous
+                        </a>
+                        <a href="#" class="relative inline-flex items-center px-4 py-2 text-sm font-medium text-indigo-600 bg-indigo-50 border border-indigo-300 rounded-lg">
+                            1
+                        </a>
+                        <a href="#" class="relative inline-flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-lg hover:bg-gray-100">
+                            2
+                        </a>
+                        <a href="#" class="relative inline-flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-lg hover:bg-gray-100">
+                            Next
+                        </a>
+                    </nav>
+                </div>
+
+            </main>
+        </div>
+    </section>
+
+    <!-- Footer Section (similar to landing page for consistency) -->
+    <footer class="bg-gray-800 text-gray-300 py-8 mt-8 rounded-t-xl shadow-xl">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8 mb-6">
+                <a href="#" class="hover:text-white transition-colors duration-300">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors duration-300">Terms of Service</a>
+                <a href="#" class="hover:text-white transition-colors duration-300">Sitemap</a>
+            </div>
+            <div class="flex justify-center space-x-6 mb-6">
+                <!-- Social Media Icons (placeholders) -->
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.29 20.44c1.86-.5 3.37-1.74 3.75-3.5h-1.92c-.17.82-.7 1.5-1.44 1.88-.74.37-1.6.43-2.4-.19-.8-.62-1.2-1.55-1.07-2.48.13-.93.75-1.7 1.6-2.1.84-.4 1.8-.4 2.64-.1.84.3 1.5.8 1.9 1.5h1.9c-.38-2.3-1.8-3.9-3.75-4.5-2-.6-4.3-.4-6 .6-1.6 1.1-2.6 2.8-2.6 4.6 0 1.8 1 3.5 2.6 4.6 1.6 1.1 3.9 1.3 6 .6zM17 12c-2.4-.2-4.5 1-5.6 3.1-.3.5-.5 1-.6 1.6h1.9c.07-.3.2-.5.3-.7.5-.8 1.4-1.3 2.5-1.3s2 .5 2.5 1.3c.1.2.2.4.3.7h1.9c-.1-2.1-1.3-3.8-3.4-4z"/></svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm3.707 9.293L12 14.999l-3.707-3.707a1 1 0 011.414-1.414L12 12.586l2.293-2.293a1 1 0 011.414 1.414z"/></svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0H5a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5V5a5 5 0 00-5-5zm-7 18.5a6.5 6.5 0 110-13 6.5 6.5 0 010 13z"/></svg>
+                </a>
+            </div>
+            <p>&copy; 2025 Starbike Motor Company. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

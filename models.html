@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbike Models - Our Bikes</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+    <!-- Header Section (consistent with other pages) -->
+    <header class="bg-white shadow-lg sticky top-0 z-50 rounded-b-xl">
+        <nav class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L3 12l5.714-2.143L11 3z"></path>
+                </svg>
+                <a href="index.html" class="text-2xl font-bold text-gray-800">Starbike</a>
+            </div>
+            <div class="mt-4 md:mt-0">
+                <ul class="flex flex-wrap justify-center space-x-6">
+                    <li><a href="index.html#home" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors duration-300">Home</a></li>
+                    <li><a href="#top" class="text-indigo-600 font-medium transition-colors duration-300">Models</a></li> <!-- Active Models link -->
+                    <li><a href="shop.html" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors duration-300">Shop</a></li>
+                    <li><a href="about.html" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors duration-300">About Us</a></li>
+                    <li><a href="contact.html" class="text-gray-600 hover:text-indigo-600 font-medium transition-colors duration-300">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Models Main Content Section -->
+    <section id="top" class="py-16 md:py-24 bg-gray-50 rounded-xl shadow-inner mt-8 mx-auto container px-4">
+        <h1 class="text-3xl md:text-5xl font-extrabold text-center mb-12 text-gray-800">Our Bike Collections</h1>
+
+        <!-- Motorcycle Section -->
+        <div class="mb-16">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-8 text-center">Motorcycles</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Motorcycle Product Card 1 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                    <img src="https://placehold.co/400x300/3B82F6/FFFFFF?text=GSX-8T" alt="GSX-8T Motorcycle" class="w-full h-48 object-cover object-center">
+                    <div class="p-4 text-center">
+                        <p class="text-sm text-gray-500 mb-1">Motorcycle</p>
+                        <h3 class="text-lg font-semibold text-gray-800">GSX-8T</h3>
+                    </div>
+                </div>
+                <!-- Motorcycle Product Card 2 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                    <img src="https://placehold.co/400x300/EF4444/FFFFFF?text=GSX-8TT" alt="GSX-8TT Motorcycle" class="w-full h-48 object-cover object-center">
+                    <div class="p-4 text-center">
+                        <p class="text-sm text-gray-500 mb-1">Motorcycle</p>
+                        <h3 class="text-lg font-semibold text-gray-800">GSX-8TT</h3>
+                    </div>
+                </div>
+                <!-- Motorcycle Product Card 3 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                    <img src="https://placehold.co/400x300/22C55E/FFFFFF?text=Honda+ADV+160" alt="Honda ADV 160" class="w-full h-48 object-cover object-center">
+                    <div class="p-4 text-center">
+                        <p class="text-sm text-gray-500 mb-1">Motorcycle</p>
+                        <h3 class="text-lg font-semibold text-gray-800">Honda ADV 160</h3>
+                    </div>
+                </div>
+                <!-- Add more motorcycle cards as needed -->
+            </div>
+        </div>
+
+        <!-- E-Bikes Section -->
+        <div class="mb-16">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-8 text-center">E-Bikes</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- E-Bike Product Card 1 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                    <img src="https://placehold.co/400x300/F97316/FFFFFF?text=Alfreda+S6" alt="Alfreda S6 E-Bike" class="w-full h-48 object-cover object-center">
+                    <div class="p-4 text-center">
+                        <p class="text-sm text-gray-500 mb-1">E-Bike</p>
+                        <h3 class="text-lg font-semibold text-gray-800">Alfreda S6</h3>
+                    </div>
+                </div>
+                <!-- E-Bike Product Card 2 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                    <img src="https://placehold.co/400x300/6366F1/FFFFFF?text=Electric+Cruiser" alt="Electric Cruiser E-Bike" class="w-full h-48 object-cover object-center">
+                    <div class="p-4 text-center">
+                        <p class="text-sm text-gray-500 mb-1">E-Bike</p>
+                        <h3 class="text-lg font-semibold text-gray-800">Electric Cruiser</h3>
+                    </div>
+                </div>
+                <!-- Add more E-Bike cards as needed -->
+            </div>
+        </div>
+
+        <!-- Bicycle Section -->
+        <div class="mb-16">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-8 text-center">Bicycles</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Bicycle Product Card 1 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                    <img src="https://placehold.co/400x300/EC4899/FFFFFF?text=Mountain+Bike" alt="Mountain Bike" class="w-full h-48 object-cover object-center">
+                    <div class="p-4 text-center">
+                        <p class="text-sm text-gray-500 mb-1">Bicycle</p>
+                        <h3 class="text-lg font-semibold text-gray-800">Explorer X200</h3>
+                    </div>
+                </div>
+                <!-- Bicycle Product Card 2 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                    <img src="https://placehold.co/400x300/8B5CF6/FFFFFF?text=Road+Bike" alt="Road Bike" class="w-full h-48 object-cover object-center">
+                    <div class="p-4 text-center">
+                        <p class="text-sm text-gray-500 mb-1">Bicycle</p>
+                        <h3 class="text-lg font-semibold text-gray-800">Speedster 5000</h3>
+                    </div>
+                </div>
+                <!-- Add more Bicycle cards as needed -->
+            </div>
+        </div>
+
+        <!-- Basic Pagination (placeholder) -->
+        <div class="flex justify-center mt-12">
+            <nav class="flex space-x-2" aria-label="Pagination">
+                <a href="#" class="relative inline-flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-lg hover:bg-gray-100">
+                    Previous
+                </a>
+                <a href="#" class="relative inline-flex items-center px-4 py-2 text-sm font-medium text-indigo-600 bg-indigo-50 border border-indigo-300 rounded-lg">
+                    1
+                </a>
+                <a href="#" class="relative inline-flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-lg hover:bg-gray-100">
+                    2
+                </a>
+                <a href="#" class="relative inline-flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-lg hover:bg-gray-100">
+                    Next
+                </a>
+            </nav>
+        </div>
+
+    </section>
+
+    <!-- Footer Section (consistent with other pages) -->
+    <footer class="bg-gray-800 text-gray-300 py-8 mt-8 rounded-t-xl shadow-xl">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8 mb-6">
+                <a href="#" class="hover:text-white transition-colors duration-300">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors duration-300">Terms of Service</a>
+                <a href="#" class="hover:text-white transition-colors duration-300">Sitemap</a>
+            </div>
+            <div class="flex justify-center space-x-6 mb-6">
+                <!-- Social Media Icons (placeholders) -->
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.29 20.44c1.86-.5 3.37-1.74 3.75-3.5h-1.92c-.17.82-.7 1.5-1.44 1.88-.74.37-1.6.43-2.4-.19-.8-.62-1.2-1.55-1.07-2.48.13-.93.75-1.7 1.6-2.1.84-.4 1.8-.4 2.64-.1.84.3 1.5.8 1.9 1.5h1.9c-.38-2.3-1.8-3.9-3.75-4.5-2-.6-4.3-.4-6 .6-1.6 1.1-2.6 2.8-2.6 4.6 0 1.8 1 3.5 2.6 4.6 1.6 1.1 3.9 1.3 6 .6zM17 12c-2.4-.2-4.5 1-5.6 3.1-.3.5-.5 1-.6 1.6h1.9c.07-.3.2-.5.3-.7.5-.8 1.4-1.3 2.5-1.3s2 .5 2.5 1.3c.1.2.2.4.3.7h1.9c-.1-2.1-1.3-3.8-3.4-4z"/></svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm3.707 9.293L12 14.999l-3.707-3.707a1 1 0 011.414-1.414L12 12.586l2.293-2.293a1 1 0 011.414 1.414z"/></svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0H5a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5V5a5 5 0 00-5-5zm-7 18.5a6.5 6.5 0 110-13 6.5 6.5 0 010 13z"/></svg>
+                </a>
+            </div>
+            <p>&copy; 2025 Starbike Motor Company. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
